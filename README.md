@@ -1,19 +1,21 @@
 # AlphaFeed
 
-AlphaFeed is a React/TypeScript frontend prototype for a social-trading style feed. It presents sample trader profiles and trade ideas, chart cards, market-style ticker UI, trader insights, and a configurable copy-rule drawer.
+A React and TypeScript frontend prototype for exploring a social-trading style feed with sample trader profiles and trade ideas.
 
-**Maintainer:** Rohit
+## Purpose and audience
 
-## What the current code does
+AlphaFeed is a UI prototype for developers exploring feed design, chart presentation, and interactive trading-related interfaces. It does not provide real trading, order execution, or wallet functionality.
 
-- Displays sample traders, posts, and trending assets from `src/data.ts`.
-- Renders trade-idea cards with entry, target, stop, and lightweight chart visuals.
-- Includes interactive trade charts and trader/portfolio-style UI.
-- Shows a ticker with **simulated** price movement; it is not a live exchange feed.
-- Provides a copy-rule drawer for editing local UI state. The drawer explicitly describes itself as a prototype and does not place orders or move funds.
-- Shows on-chain detail panels using prototype verification data. The displayed hashes/blocks are not proof of real transactions.
+## Features
 
-This repository is currently frontend-only. There is no connected trading backend, wallet execution, verified on-chain transaction source, or real order routing in the current implementation.
+- Sample trader profiles, posts, and trending assets.
+- Trade-idea cards with entry, target, stop, and chart visuals.
+- Interactive chart presentation.
+- Simulated ticker movement (not a live exchange feed).
+- Copy-rule drawer that edits local UI state only.
+- Prototype on-chain detail panels; displayed values are not verified transaction evidence.
+
+The repository is frontend-only. It has no connected trading backend, wallet execution, verified on-chain transaction source, or real order routing in the current implementation.
 
 ## Tech stack
 
@@ -24,9 +26,18 @@ This repository is currently frontend-only. There is no connected trading backen
 - lightweight-charts
 - lucide-react
 
-## Run locally
+## Screenshots and demo
 
-Requirements: Node.js 22.x and npm.
+No dedicated screenshot or verified live demo URL was found in the repository. TODO: add a screenshot or a tested demo link.
+
+## Prerequisites
+
+- Node.js
+- npm
+
+## Install and run
+
+From the repository root:
 
 ```bash
 npm install
@@ -40,22 +51,20 @@ npm run build
 npm run preview
 ```
 
-## Important files
+These commands match the scripts declared in `package.json`.
 
-- `src/App.tsx`: main application shell and feed/navigation UI.
-- `src/data.ts`: demo traders, sample trade ideas, and trending assets.
-- `src/domain/trading.ts`: shared TypeScript data types.
-- `src/components/InteractiveTradeChart.tsx`: chart presentation.
-- `src/components/LiveTicker.tsx`: simulated market ticker.
-- `src/components/CopyDrawer.tsx`: prototype copy-rule interface.
-- `src/components/OnChainDetails.tsx`: prototype transaction detail panel.
-- `src/hooks/usePerformanceMode.ts`: performance-mode state.
-- `index.html`, `src/main.tsx`: Vite entry points.
+## Environment variables
 
-## TODO
+No application environment variables were identified in the current frontend source/configuration scan.
 
-- Replace all demo trader and post data with an explicitly sourced backend feed.
-- Integrate real market data only after adding validation, rate limits, and clear source attribution.
-- Implement secure wallet and order workflows before describing any copy function as real trading.
-- Populate on-chain fields from verified transaction receipts instead of prototype values.
-- Add automated tests and clear product/legal disclosures before any production use.
+## Tests
+
+No automated test script or test directory was identified in the current repository scan.
+
+## Project status
+
+Frontend prototype / in progress. Demo data and local-only interaction flows are intentional limitations; backend, real market data, wallet operations, and verified transaction sourcing are not implemented.
+
+## License
+
+An MIT license is proposed in the separate open [PR #1](https://github.com/pharswanmohit07-cell/AlphaFeed/pull/1). It is not yet merged into the default branch.
